@@ -33,7 +33,7 @@ tkinter_colors = [
 
 
 
-niveau = 11
+niveau = 1
 niv_bar= 0
 nombre_de_click = 0
 sec = 0
@@ -275,4 +275,5 @@ counter.place(x=0,y=45)
 
 
 fen.title("Monaco")
+
 fen.mainloop()
